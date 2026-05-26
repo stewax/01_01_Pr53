@@ -1,13 +1,13 @@
 ﻿using MySql.Data.MySqlClient;
-using ReportGeneration_Kazakov.Models;
-using ReportGeneration_Kazakov.Classes.Common;
+using ReportGeneration_Osennikov.Models;
+using ReportGeneration_Osennikov.Classes.Common;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace ReportGeneration_Kazakov.Classes
+namespace ReportGeneration_Osennikov.Classes
 {
     public class DisciplineContext : Discipline
     {

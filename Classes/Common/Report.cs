@@ -4,11 +4,11 @@ using System;
 using System.Collections.Generic;
 using Excel = Microsoft.Office.Interop.Excel;
 
-namespace ReportGeneration_Kazakov.Classes.Common
+namespace ReportGeneration_Osennikov.Classes.Common
 {
     public class Report
     {
-        public static void Group(int IdGroup, ReportGeneration_Kazakov.Pages.Main Main)
+        public static void Group(int IdGroup, ReportGeneration_Osennikov.Pages.Main Main)
         {
             SaveFileDialog SFD = new SaveFileDialog()
             {

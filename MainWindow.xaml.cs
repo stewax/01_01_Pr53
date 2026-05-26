@@ -13,7 +13,7 @@ using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
 
-namespace ReportGeneration_Kazakov
+namespace ReportGeneration_Osennikov
 {
     /// <summary>
     /// Логика взаимодействия для MainWindow.xaml

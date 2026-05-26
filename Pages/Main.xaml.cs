@@ -12,11 +12,11 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
-using ReportGeneration_Kazakov.Models;
-using ReportGeneration_Kazakov.Classes.Common;
-using ReportGeneration_Kazakov.Classes;
+using ReportGeneration_Osennikov.Models;
+using ReportGeneration_Osennikov.Classes.Common;
+using ReportGeneration_Osennikov.Classes;
 
-namespace ReportGeneration_Kazakov.Pages
+namespace ReportGeneration_Osennikov.Pages
 {
     /// <summary>
     /// Логика взаимодействия для Main.xaml

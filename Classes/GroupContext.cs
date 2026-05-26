@@ -1,15 +1,15 @@
 ﻿using MySql.Data.MySqlClient;
-using ReportGeneration_Kazakov.Classes.Common;
-using ReportGeneration_Kazakov.Models;
+using ReportGeneration_Osennikov.Classes.Common;
+using ReportGeneration_Osennikov.Models;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Text.RegularExpressions;
 using System.Threading.Tasks;
-using Group = ReportGeneration_Kazakov.Models.Group;
+using Group = ReportGeneration_Osennikov.Models.Group;
 
-namespace ReportGeneration_Kazakov.Classes
+namespace ReportGeneration_Osennikov.Classes
 {
     public class GroupContext : Group
     {

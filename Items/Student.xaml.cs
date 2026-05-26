@@ -1,5 +1,5 @@
-﻿using ReportGeneration_Kazakov.Classes;
-using ReportGeneration_Kazakov.Pages;
+﻿using ReportGeneration_Osennikov.Classes;
+using ReportGeneration_Osennikov.Pages;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -14,10 +14,10 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
-using ReportGeneration_Kazakov.Models;
-using ReportGeneration_Kazakov.Classes.Common;
+using ReportGeneration_Osennikov.Models;
+using ReportGeneration_Osennikov.Classes.Common;
 
-namespace ReportGeneration_Kazakov.Items
+namespace ReportGeneration_Osennikov.Items
 {
     /// <summary>
     /// Логика взаимодействия для Student.xaml

@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace ReportGeneration_Kazakov.Properties
+namespace ReportGeneration_Osennikov.Properties
 {
 
 
